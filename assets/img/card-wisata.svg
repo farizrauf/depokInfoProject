@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Wisata Depok">
+  <rect width="900" height="520" fill="#DCEBFF"/>
+  <circle cx="690" cy="130" r="78" fill="#F6B73C"/>
+  <path d="M0 346c140-70 248-80 352-20 130 75 251 63 390-36 58-41 107-61 158-69v299H0z" fill="#003F87" opacity=".78"/>
+  <path d="M80 380l150-170 130 145 80-95 180 210H80z" fill="#FFFFFF" opacity=".86"/>
+  <path d="M510 382c42-90 94-142 155-142s113 52 155 142H510z" fill="#78B7FF"/>
+</svg>

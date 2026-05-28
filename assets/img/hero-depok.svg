@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Depok city skyline">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#003F87"/>
+      <stop offset="1" stop-color="#1D75D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1260" cy="160" r="130" fill="#F6B73C" opacity=".7"/>
+  <path d="M0 650c170-110 315-120 485-34 150 76 286 86 452 0 205-106 409-93 663 52v232H0z" fill="#EAF2FB" opacity=".28"/>
+  <path d="M110 630h95V420h120v210h70V360h145v270h90V470h120v160h110V320h160v310h90V430h130v200h130V540h120v90h80v270H110z" fill="#001D42" opacity=".56"/>
+  <path d="M170 454h22v34h-22zm58 0h22v34h-22zm180-38h24v36h-24zm74 0h24v36h-24zm420-38h26v38h-26zm82 0h26v38h-26zm210 94h24v34h-24zm70 0h24v34h-24z" fill="#F8FBFF" opacity=".6"/>
+</svg>

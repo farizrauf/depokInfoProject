@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-label="InfoDepok">
+  <rect width="800" height="520" fill="#EAF2FB"/>
+  <path d="M0 390c96-60 177-77 270-49 94 28 164 7 254-50 86-55 178-70 276-31v260H0z" fill="#003F87" opacity=".18"/>
+  <circle cx="620" cy="148" r="76" fill="#f59e0b" opacity=".28"/>
+  <text x="64" y="262" font-family="Plus Jakarta Sans, ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="700" fill="#003F87">InfoDepok</text>
+  <text x="68" y="316" font-family="Plus Jakarta Sans, ui-sans-serif, system-ui, sans-serif" font-size="24" fill="#637083">Informasi Kota Depok</text>
+</svg>

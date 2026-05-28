@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Fasilitas umum">
+  <rect width="900" height="520" fill="#EAF2FB"/>
+  <rect x="130" y="210" width="640" height="210" rx="18" fill="#003F87"/>
+  <path d="M110 216l340-132 340 132z" fill="#F6B73C"/>
+  <rect x="205" y="268" width="92" height="152" fill="#fff" opacity=".88"/>
+  <rect x="404" y="268" width="92" height="152" fill="#fff" opacity=".88"/>
+  <rect x="603" y="268" width="92" height="152" fill="#fff" opacity=".88"/>
+</svg>

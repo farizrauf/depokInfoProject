@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="UMKM Depok">
+  <rect width="900" height="520" fill="#FFF7E6"/>
+  <rect x="120" y="170" width="660" height="240" rx="20" fill="#003F87"/>
+  <path d="M160 170h580l-44-82H204z" fill="#1D75D8"/>
+  <path d="M190 88h105v82H160zm145 0h105v82H305zm145 0h105v82H450zm145 0h105v82H595z" fill="#F6B73C"/>
+  <rect x="210" y="240" width="190" height="110" rx="12" fill="#fff" opacity=".9"/>
+  <rect x="470" y="240" width="210" height="110" rx="12" fill="#fff" opacity=".72"/>
+</svg>

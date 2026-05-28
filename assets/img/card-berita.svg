@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Berita Depok">
+  <rect width="900" height="520" fill="#EAF2FB"/>
+  <rect x="135" y="84" width="630" height="352" rx="18" fill="#FFFFFF"/>
+  <rect x="180" y="135" width="220" height="42" rx="8" fill="#003F87"/>
+  <rect x="180" y="214" width="540" height="24" rx="8" fill="#B8D8FF"/>
+  <rect x="180" y="265" width="480" height="24" rx="8" fill="#B8D8FF"/>
+  <rect x="180" y="316" width="330" height="24" rx="8" fill="#B8D8FF"/>
+  <circle cx="664" cy="156" r="54" fill="#F6B73C"/>
+</svg>

@@ -1,0 +1,67 @@
+# InfoDepok - Git Ignore File
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# PHP
+vendor/
+composer.lock
+*.log
+
+# Sessions
+storage/sessions/*
+!storage/sessions/.gitkeep
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Config (uncomment jika ingin ignore config)
+# config/config.php
+
+# Database dumps
+*.sql.gz
+*.sql.zip
+backup/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+error_log
+access_log
+
+# Cache
+cache/
+*.cache
+
+# Node modules (jika ada)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+.env.*.local

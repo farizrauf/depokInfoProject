@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Transportasi Depok">
+  <rect width="900" height="520" fill="#EAF2FB"/>
+  <path d="M80 360h740v50H80z" fill="#003F87"/>
+  <path d="M190 172h520c48 0 86 38 86 86v102H104V258c0-48 38-86 86-86z" fill="#1D75D8"/>
+  <rect x="170" y="220" width="165" height="72" rx="10" fill="#fff" opacity=".88"/>
+  <rect x="370" y="220" width="165" height="72" rx="10" fill="#fff" opacity=".88"/>
+  <rect x="570" y="220" width="130" height="72" rx="10" fill="#fff" opacity=".88"/>
+  <circle cx="235" cy="384" r="45" fill="#172033"/>
+  <circle cx="660" cy="384" r="45" fill="#172033"/>
+  <circle cx="235" cy="384" r="18" fill="#F6B73C"/>
+  <circle cx="660" cy="384" r="18" fill="#F6B73C"/>
+</svg>
